@@ -198,6 +198,8 @@ textarea { font: 12px/1.6 ui-monospace, Menlo, Consolas, monospace; color: var(-
 .vinfo { font-size: 12px; color: var(--muted); font-weight: 700; }
 .item .vc { font-size: 11px; font-weight: 700; color: var(--pt); }
 @media (prefers-reduced-motion: no-preference) { .item, .pill, .nav button, .duel-btn { transition: border-color .12s, color .12s; } }
+/* iPhoneは16px未満の入力欄をタップすると画面を拡大するので、入力欄だけ16pxにそろえる */
+input[type="search"], input[type="text"], select, textarea { font-size: 16px; }
 </style>
 
 <div class="wrap">
